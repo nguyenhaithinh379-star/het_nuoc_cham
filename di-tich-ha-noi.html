@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Di Tích Lịch Sử Hà Nội - Nghìn Năm Văn Hiến</title>
+  
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FAF6F0',
+            vermilion: '#9B2226',
+            vermilionDark: '#78171A',
+            bronze: '#CA6702',
+            goldLight: '#EE9B00',
+            ink: '#2B2118',
+            muted: '#6B5B4D'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #FAF6F0;
+      color: #2B2118;
+      background-image: radial-gradient(#d8ccb8 0.75px, transparent 0.75px);
+      background-size: 24px 24px;
+    }
+    .card-hover {
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 25px -5px rgba(155, 34, 38, 0.12), 0 8px 10px -6px rgba(155, 34, 38, 0.08);
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF6F0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CA6702;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-vermilion selection:text-white">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-amber-900/15 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-full bg-vermilion text-amber-100 flex items-center justify-center font-serif font-bold text-lg shadow-inner border border-amber-400/50 group-hover:scale-105 transition">
+          TL
+        </div>
+        <div>
+          <span class="font-serif font-bold text-xl text-vermilion tracking-wide">Thăng Long Ký</span>
+          <span class="hidden sm:inline-block text-xs text-muted ml-2 border-l border-amber-900/20 pl-2">Di sản Hà Nội</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-ink">
+        <a href="#kham-pha" class="hover:text-vermilion transition">Danh Mục Di Tích</a>
+        <a href="#dong-thoi-gian" class="hover:text-vermilion transition">Dòng Chảy Lịch Sử</a>
+        <a href="#do-vui" class="hover:text-vermilion transition">Góc Đố Vui</a>
+      </nav>
+
+      <a href="#kham-pha" class="bg-vermilion hover:bg-vermilionDark text-amber-50 text-xs sm:text-sm font-medium px-4 py-2 rounded-full transition shadow-sm">
+        Khám phá ngay
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#3D0C0E] via-[#6B1417] to-[#2B170A] text-amber-50">
+    <div class="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1555921015-5532091f6026?auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center mix-blend-luminosity"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 text-center">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-200 text-xs font-semibold uppercase tracking-widest mb-4">
+        1010 – Nghìn Năm Văn Hiến
+      </span>
+      <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold leading-tight max-w-4xl mx-auto text-amber-50 drop-shadow">
+        Dấu Ấn Vàng Son <br class="hidden sm:block" />
+        <span class="text-amber-300 italic">Di Tích Lịch Sử Hà Nội</span>
+      </h1>
+      <p class="mt-6 text-base sm:text-lg text-amber-100/85 max-w-2xl mx-auto leading-relaxed">
+        Hành trình ngược dòng thời gian khám phá những công trình kiến trúc, đền đài, thành quách và chứng tích cách mạng làm nên linh hồn của mảnh đất Kinh kỳ.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a href="#kham-pha" class="px-6 py-3 rounded-lg bg-amber-500 hover:bg-amber-400 text-ink font-semibold text-sm transition shadow-lg">
+          Danh sách di tích tiêu biểu
+        </a>
+        <a href="#do-vui" class="px-6 py-3 rounded-lg bg-white/10 hover:bg-white/20 border border-amber-200/30 text-amber-50 font-medium text-sm transition backdrop-blur-sm">
+          Thử tài sử học
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content: Search, Filter & Grid -->
+  <main id="kham-pha" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-vermilion">Quần Thể Di Tích Tiêu Biểu</h2>
+      <div class="w-20 h-1 bg-bronze mx-auto mt-3 rounded-full"></div>
+      <p class="text-muted mt-3 text-sm sm:text-base">
+        Chọn danh mục hoặc nhập từ khóa để tìm hiểu lịch sử, kiến trúc và thông tin tham quan từng địa điểm.
+      </p>
+    </div>
+
+    <!-- Search & Filter Bar -->
+    <div class="bg-white/80 backdrop-blur-sm p-4 rounded-2xl border border-amber-900/15 shadow-sm mb-10 flex flex-col md:flex-row gap-4 justify-between items-center">
+      <!-- Category Buttons -->
+      <div id="filter-buttons" class="flex flex-wrap justify-center gap-2">
+        <button data-category="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-vermilion text-white transition">
+          Tất cả (6)
+        </button>
+        <button data-category="hoang-cung" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-amber-100/70 text-ink hover:bg-amber-200/70 transition">
+          Hoàng cung & Thành quách
+        </button>
+        <button data-category="van-hoa" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-amber-100/70 text-ink hover:bg-amber-200/70 transition">
+          Giáo dục & Văn hóa
+        </button>
+        <button data-category="tam-linh" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-amber-100/70 text-ink hover:bg-amber-200/70 transition">
+          Tâm linh & Tôn giáo
+        </button>
+        <button data-category="cach-mang" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-amber-100/70 text-ink hover:bg-amber-200/70 transition">
+          Cách mạng & Kháng chiến
+        </button>
+      </div>
+
+      <!-- Search Input -->
+      <div class="relative w-full md:w-72">
+        <input 
+          type="text" 
+          id="search-input" 
+          placeholder="Tìm tên di tích, quận..." 
+          class="w-full pl-10 pr-4 py-2 rounded-full border border-amber-900/20 bg-paper/60 text-sm focus:outline-none focus:border-vermilion focus:ring-1 focus:ring-vermilion"
+        />
+        <svg class="w-4 h-4 text-muted absolute left-3.5 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Relics Grid -->
+    <div id="relics-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Cards will be injected by JavaScript -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="hidden text-center py-12">
+      <p class="text-lg font-serif text-muted">Không tìm thấy di tích phù hợp với từ khóa của bạn.</p>
+      <button onclick="resetFilters()" class="mt-3 text-sm text-vermilion font-semibold underline">Xóa bộ lọc</button>
+    </div>
+  </main>
+
+  <!-- Timeline Section -->
+  <section id="dong-thoi-gian" class="bg-amber-950/5 border-y border-amber-900/10 py-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="font-serif text-3xl font-bold text-vermilion">Dòng Chảy Lịch Sử Thăng Long - Hà Nội</h2>
+        <p class="text-muted text-sm mt-2">Những cột mốc vàng son gắn liền với sự hình thành các di sản</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <div class="bg-white p-5 rounded-xl border-t-4 border-vermilion shadow-sm">
+          <span class="text-xs font-bold text-bronze uppercase">Năm 1010</span>
+          <h3 class="font-serif font-bold text-lg mt-1 text-ink">Dời Đô Về Thăng Long</h3>
+          <p class="text-xs text-muted mt-2 leading-relaxed">Vua Lý Thái Tổ ban Chiếu dời đô từ Hoa Lư ra thành Đại La, đặt tên là Thăng Long, khởi dựng Hoàng thành.</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl border-t-4 border-bronze shadow-sm">
+          <span class="text-xs font-bold text-bronze uppercase">Năm 1070 – 1076</span>
+          <h3 class="font-serif font-bold text-lg mt-1 text-ink">Xây Dựng Quốc Tử Giám</h3>
+          <p class="text-xs text-muted mt-2 leading-relaxed">Vua Lý Thánh Tông lập Văn Miếu, vua Lý Nhân Tông mở Quốc Tử Giám — trường đại học đầu tiên của Việt Nam.</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl border-t-4 border-vermilion shadow-sm">
+          <span class="text-xs font-bold text-bronze uppercase">Năm 1831</span>
+          <h3 class="font-serif font-bold text-lg mt-1 text-ink">Danh Xưng Hà Nội</h3>
+          <p class="text-xs text-muted mt-2 leading-relaxed">Vua Minh Mạng thực hiện cải cách hành chính, lập tỉnh Hà Nội (nằm giữa sông Hồng và sông Đáy).</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl border-t-4 border-bronze shadow-sm">
+          <span class="text-xs font-bold text-bronze uppercase">Ngày 02/09/1945</span>
+          <h3 class="font-serif font-bold text-lg mt-1 text-ink">Tuyên Ngôn Độc Lập</h3>
+          <p class="text-xs text-muted mt-2 leading-relaxed">Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập tại Quảng trường Ba Đình, khai sinh nước Việt Nam Dân chủ Cộng hòa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Quiz Section -->
+  <section id="do-vui" class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="bg-white rounded-2xl border border-amber-900/15 shadow-md overflow-hidden">
+      <div class="bg-vermilion text-amber-50 px-6 py-5 flex items-center justify-between">
+        <div>
+          <h2 class="font-serif text-2xl font-bold">Góc Đố Vui Di Sản</h2>
+          <p class="text-xs text-amber-200 mt-0.5">Kiểm tra hiểu biết của bạn về các di tích lịch sử Hà Nội</p>
+        </div>
+        <span id="quiz-progress" class="bg-white/15 px-3 py-1 rounded-full text-xs font-semibold">Câu 1 / 5</span>
+      </div>
+
+      <div id="quiz-body" class="p-6 sm:p-8">
+        <h3 id="quiz-question" class="font-serif text-xl font-bold text-ink mb-5"></h3>
+        <div id="quiz-options" class="space-y-3"></div>
+        <div id="quiz-feedback" class="hidden mt-5 p-4 rounded-xl text-sm leading-relaxed"></div>
+        <div class="mt-6 flex justify-end">
+          <button id="next-btn" onclick="nextQuestion()" class="hidden px-5 py-2.5 rounded-lg bg-bronze hover:bg-amber-700 text-white text-sm font-semibold transition">
+            Câu tiếp theo →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#2B2118] text-amber-100/80 py-10 text-center text-sm">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="font-serif text-lg text-amber-300 font-semibold">Thăng Long Ký — Bảo Tồn & Lan Tỏa Di Sản Việt</p>
+      <p class="text-xs text-amber-100/60 mt-2">Thiết kế nhằm mục đích giáo dục và quảng bá giá trị văn hóa lịch sử Thủ đô Hà Nội.</p>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/65 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="bg-paper rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl border border-amber-900/20 animate-[fadeIn_0.2s_ease-out]">
+      <div class="relative h-64 sm:h-72">
+        <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
+        <button onclick="closeModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/60 hover:bg-vermilion text-white flex items-center justify-center transition">
+          ✕
+        </button>
+        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-6">
+          <span id="modal-badge" class="inline-block px-2.5 py-0.5 rounded bg-amber-500 text-ink text-xs font-bold mb-1.5"></span>
+          <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-white"></h3>
+        </div>
+      </div>
+
+      <div class="p-6 sm:p-8 space-y-5 max-h-[65vh] overflow-y-auto">
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 bg-amber-900/5 p-3.5 rounded-xl text-xs">
+          <div>
+            <span class="text-muted block">Địa điểm</span>
+            <strong id="modal-location" class="text-ink"></strong>
+          </div>
+          <div>
+            <span class="text-muted block">Niên đại</span>
+            <strong id="modal-era" class="text-ink"></strong>
+          </div>
+          <div class="col-span-2 sm:col-span-1">
+            <span class="text-muted block">Giá vé tham khảo</span>
+            <strong id="modal-ticket" class="text-vermilion"></strong>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-serif font-bold text-lg text-vermilion mb-1.5">Lịch sử hình thành</h4>
+          <p id="modal-history" class="text-sm text-ink/90 leading-relaxed"></p>
+        </div>
+
+        <div>
+          <h4 class="font-serif font-bold text-lg text-vermilion mb-1.5">Giá trị kiến trúc & Văn hóa</h4>
+          <p id="modal-architecture" class="text-sm text-ink/90 leading-relaxed"></p>
+        </div>
+
+        <div class="pt-2 border-t border-amber-900/10 flex justify-between items-center text-xs text-muted">
+          <span>Giờ mở cửa: <strong id="modal-hours" class="text-ink"></strong></span>
+          <button onclick="closeModal()" class="px-4 py-2 rounded-lg bg-vermilion text-white font-medium hover:bg-vermilionDark transition">
+            Đóng lại
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Logic -->
+  <script>
+    const relicsData = [
+      {
+        id: 1,
+        name: "Hoàng Thành Thăng Long",
+        category: "hoang-cung",
+        categoryName: "Hoàng cung & Thành quách",
+        location: "Quận Ba Đình, Hà Nội",
+        era: "Thế kỷ XI (Nhà Lý)",
+        hours: "08:00 – 17:00 (Thứ 3 – Chủ nhật)",
+        ticket: "70.000 VNĐ / người lớn",
+        image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=900&q=80",
+        shortDesc: "Quần thể di tích gắn liền với lịch sử kinh thành Thăng Long suốt hơn 10 thế kỷ, được UNESCO công nhận là Di sản Văn hóa Thế giới.",
+        history: "Được khởi dựng từ năm 1010 dưới triều vua Lý Thái Tổ ngay sau khi dời đô từ Hoa Lư ra Đại La. Trải qua các triều đại Lý, Trần, Lê sơ, Mạc và Lê Trung Hưng, nơi đây luôn là trung tâm quyền lực chính trị cao nhất của quốc gia Đại Việt.",
+        architecture: "Nổi bật với Đoan Môn, nền điện Kính Thiên với đôi rồng đá chạm khắc tinh xảo thời Lê sơ, Cột cờ Hà Nội, Hậu Lâu cùng khu khảo cổ học 18 Hoàng Diệu lưu giữ nhiều tầng văn hóa chồng xếp lên nhau."
+      },
+      {
+        id: 2,
+        name: "Văn Miếu – Quốc Tử Giám",
+        category: "van-hoa",
+        categoryName: "Giáo dục & Văn hóa",
+        location: "Quận Đống Đa, Hà Nội",
+        era: "Năm 1070 – 1076",
+        hours: "08:00 – 17:00 hàng ngày",
+        ticket: "70.000 VNĐ / người lớn",
+        image: "https://images.unsplash.com/photo-1599708153386-62bf3f035c78?auto=format&fit=crop&w=900&q=80",
+        shortDesc: "Biểu tượng của tinh thần hiếu học và nền giáo dục Nho học Việt Nam, nơi lưu giữ 82 bia Tiến sĩ được UNESCO vinh danh.",
+        history: "Văn Miếu được xây dựng năm 1070 dưới thời vua Lý Thánh Tông để thờ Khổng Tử và các bậc hiền triết. Năm 1076, vua Lý Nhân Tông cho lập Quốc Tử Giám bên cạnh, trở thành trường đại học đầu tiên của nước ta.",
+        architecture: "Bố cục đăng đối theo trục Bắc – Nam gồm 5 khu vực qua các cổng: Văn Miếu Môn, Đại Trung Môn, Khuê Văn Các (biểu tượng Thủ đô), Vườn bia Tiến sĩ đặt trên lưng rùa đá và khu Điện Đại Thành, Thái Học."
+      },
+      {
+        id: 3,
+        name: "Di Tích Nhà Tù Hỏa Lò",
+        category: "cach-mang",
+        categoryName: "Cách mạng & Kháng chiến",
+        location: "Quận Hoàn Kiếm, Hà Nội",
+        era: "Năm 1896",
+        hours: "08:00 – 17:00 hàng ngày",
+        ticket: "50.000 VNĐ / người lớn",
+        image: "https://images.unsplash.com/photo-1555921015-5532091f6026?auto=format&fit=crop&w=900&q=80",
+        shortDesc: "Nơi từng giam giữ nhiều chiến sĩ cách mạng kiên trung của Việt Nam trong thời kỳ đấu tranh giành độc lập dân tộc.",
+        history: "Được thực dân Pháp xây dựng năm 1896 trên đất làng Phụ Khánh (nổi tiếng nghề làm đồ gốm, hỏa lò). Đây từng là nơi giam cầm các nhà yêu nước Phan Bội Châu, Lương Văn Can cùng nhiều Tổng Bí thư Đảng như Nguyễn Văn Cừ, Trường Chinh, Lê Duẩn.",
+        architecture: "Kiến trúc nhà tù kiên cố bậc nhất Đông Dương thời bấy giờ với tường đá dày 0,5m, cao 4m gia cố dây thép gai điện. Ngày nay, khu di tích tái hiện chân thực tinh thần bất khuất qua các phòng giam tập thể, xà lim và hệ thống cống ngầm vượt ngục."
+      },
+      {
+        id: 4,
+        name: "Chùa Một Cột (Diên Hựu Tự)",
+        category: "tam-linh",
+        categoryName: "Tâm linh & Tôn giáo",
+        location: "Quận Ba Đình, Hà Nội",
+        era: "Năm 1049 (Triều Lý)",
+        hours: "07:00 – 18:00 hàng ngày",
+        ticket: "Miễn phí tham quan",
+        image: "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80",
+        shortDesc: "Ngôi chùa có kiến trúc độc đáo bậc nhất châu Á với tạo hình một đóa sen nghìn cánh vươn lên giữa mặt hồ Linh Chiểu.",
+        history: "Khởi công năm 1049 dưới triều vua Lý Thái Tông. Tương truyền nhà vua chiêm bao thấy Phật Bà Quan Âm ngồi trên tòa sen dắt vua lên đài, tỉnh dậy bèn nghe lời thiền sư Thiền Tuệ dựng chùa cột đá giữa hồ để cầu phúc dài lâu.",
+        architecture: "Đài Liên Hoa hình vuông bằng gỗ dựng trên một cột trụ đá lớn cao 4m cắm sâu dưới lòng hồ. Hệ thống xà gỗ đan cài vững chắc như cánh sen đỡ lấy ngôi điện thờ Phật Bà Quan Âm bên trên."
+      },
+      {
+        id: 5,
+        name: "Đền Ngọc Sơn & Cầu Thê Húc",
+        category: "tam-linh",
+        categoryName: "Tâm linh & Tôn giáo",
+        location: "Hồ Hoàn Kiếm, Hà Nội",
+        era: "Thế kỷ XIX",
+        hours: "08:00 – 18:00 hàng ngày",
+        ticket: "30.000 VNĐ / người lớn",
+        image: "https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?auto=format&fit=crop&w=900&q=80",
+        shortDesc: "Quần thể di tích tâm linh giữa lòng Hồ Gươm gắn với truyền thuyết trả gươm báu và tinh thần văn chương Thăng Long.",
+        history: "Ban đầu có tên là chùa Ngọc Sơn, sau được cải tạo thành đền thờ Đức Thánh Trần (Hưng Đạo Đại Vương Trần Quốc Tuấn) và Văn Xương Đế Quân. Năm 1865, danh sĩ Nguyễn Văn Siêu cho tu sửa, xây Tháp Bút, Đài Nghiên và cầu Thê Húc.",
+        architecture: "Sự hòa quyện giữa thiên nhiên và triết lý Nho – Đạo – Phật: Tháp Bút vươn cao với ba chữ 'Tả Thanh Thiên' (viết lên trời xanh), cầu Thê Húc sơn son cong như con tôm dẫn vào đảo Ngọc rợp bóng cổ thụ."
+      },
+      {
+        id: 6,
+        name: "Quảng Trường Ba Đình & Lăng Bác",
+        category: "cach-mang",
+        categoryName: "Cách mạng & Kháng chiến",
+        location: "Quận Ba Đình, Hà Nội",
+        era: "Năm 1945 – 1975",
+        hours: "07:30 – 10:30 (Đóng cửa Thứ 2 & Thứ 6)",
+        ticket: "Miễn phí đối với công dân Việt Nam",
+        image: "https://images.unsplash.com/photo-1565060169194-19fabf63012c?auto=format&fit=crop&w=900&q=80",
+        shortDesc: "Trái tim chính trị của cả nước, nơi Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập khai sinh nước Việt Nam mới.",
+        history: "Ngày 2/9/1945, tại quảng trường này, Chủ tịch Hồ Chí Minh đã đọc Tuyên ngôn Độc lập trước hàng chục vạn đồng bào. Lăng Chủ tịch Hồ Chí Minh được khởi công năm 1973 và khánh thành năm 1975 để giữ gìn lâu dài thi hài Người.",
+        architecture: "Lăng gồm 3 lớp với chiều cao 21,6m, kết cấu vững chắc chịu được động đất cấp 7, ốp đá granite xám và đá đỏ vùng Nghệ An – Thanh Hóa, phía trước là thảm cỏ xanh trải rộng trên Quảng trường Ba Đình lịch sử."
+      }
+    ];
+
+    const quizData = [
+      {
+        question: "Vua Lý Thái Tổ ban Chiếu dời đô từ Hoa Lư ra thành Đại La và đặt tên mới là Thăng Long vào năm nào?",
+        options: ["Năm 938", "Năm 1010", "Năm 1070", "Năm 1428"],
+        correct: 1,
+        explanation: "Mùa thu năm 1010, vua Lý Thái Tổ dời đô về Đại La, thấy rồng vàng bay lên nên đổi tên thành là Thăng Long."
+      },
+      {
+        question: "Công trình nào bên trong Văn Miếu – Quốc Tử Giám được chọn làm biểu tượng chính thức của Thủ đô Hà Nội?",
+        options: ["Văn Miếu Môn", "Khuê Văn Các", "Điện Đại Thành", "Tháp Bút"],
+        correct: 1,
+        explanation: "Khuê Văn Các (xây dựng năm 1805 dưới triều Nguyễn) với kiến trúc gác vuông tám mái là biểu tượng văn hiến của Thủ đô Hà Nội."
+      },
+      {
+        question: "Chùa Một Cột (Diên Hựu tự) được xây dựng dưới triều đại nào?",
+        options: ["Triều Lý", "Triều Trần", "Triều Lê sơ", "Triều Nguyễn"],
+        correct: 0,
+        explanation: "Chùa Một Cột được khởi công vào năm 1049 dưới triều vua Lý Thái Tông."
+      },
+      {
+        question: "Ba chữ Hán khắc trên thân Tháp Bút ở lối vào đền Ngọc Sơn có nghĩa là gì?",
+        options: ["Nghìn năm văn hiến", "Viết lên trời xanh", "Nam quốc sơn hà", "Uống nước nhớ nguồn"],
+        correct: 1,
+        explanation: "Ba chữ 'Tả Thanh Thiên' (寫青天) do danh sĩ Nguyễn Văn Siêu đề có nghĩa là 'Viết lên trời xanh', thể hiện khí phách của kẻ sĩ Bắc Hà."
+      },
+      {
+        question: "Di tích nào của Hà Nội được UNESCO công nhận là Di sản Văn hóa Thế giới vào đúng dịp kỷ niệm 1000 năm Thăng Long (năm 2010)?",
+        options: ["Khu Trung tâm Hoàng thành Thăng Long", "Chùa Hương", "Làng cổ Đường Lâm", "Thành Cổ Loa"],
+        correct: 0,
+        explanation: "Ngày 31/7/2010, Khu Trung tâm Hoàng thành Thăng Long – Hà Nội chính thức được UNESCO ghi danh là Di sản Văn hóa Thế giới."
+      }
+    ];
+
+    let currentCategory = 'all';
+    let searchQuery = '';
+    let currentQuizIndex = 0;
+    let score = 0;
+    let answered = false;
+
+    function renderRelics() {
+      const grid = document.getElementById('relics-grid');
+      const emptyState = document.getElementById('empty-state');
+
+      const filtered = relicsData.filter(item => {
+        const matchCat = currentCategory === 'all' || item.category === currentCategory;
+        const matchSearch = item.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                            item.location.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                            item.shortDesc.toLowerCase().includes(searchQuery.toLowerCase());
+        return matchCat && matchSearch;
+      });
+
+      grid.innerHTML = '';
+
+      if (filtered.length === 0) {
+        emptyState.classList.remove('hidden');
+        return;
+      } else {
+        emptyState.classList.add('hidden');
+      }
+
+      filtered.forEach(item => {
+        const card = document.createElement('article');
+        card.className = "bg-white rounded-2xl overflow-hidden border border-amber-900/15 shadow-sm card-hover flex flex-col justify-between";
+        card.innerHTML = `
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover transition duration-500 hover:scale-105" />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-paper/95 text-vermilion text-xs font-semibold shadow-sm">
+                ${item.categoryName}
+              </span>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-1.5 text-xs text-bronze font-medium mb-1.5">
+                <span>📍 ${item.location}</span>
+                <span>•</span>
+                <span>${item.era}</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-ink mb-2.5">${item.name}</h3>
+              <p class="text-sm text-muted leading-relaxed line-clamp-3">${item.shortDesc}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2">
+            <button onclick="openModal(${item.id})" class="w-full py-2.5 rounded-xl border border-vermilion text-vermilion hover:bg-vermilion hover:text-white font-semibold text-sm transition">
+              Xem chi tiết di tích
+            </button>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-vermilion', 'text-white');
+          b.classList.add('bg-amber-100/70', 'text-ink');
+        });
+        btn.classList.remove('bg-amber-100/70', 'text-ink');
+        btn.classList.add('bg-vermilion', 'text-white');
+        
+        currentCategory = btn.getAttribute('data-category');
+        renderRelics();
+      });
+    });
+
+    document.getElementById('search-input').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderRelics();
+    });
+
+    function resetFilters() {
+      currentCategory = 'all';
+      searchQuery = '';
+      document.getElementById('search-input').value = '';
+      document.querySelector('[data-category="all"]').click();
+    }
+
+    function openModal(id) {
+      const item = relicsData.find(r => r.id === id);
+      if (!item) return;
+
+      document.getElementById('modal-img').src = item.image;
+      document.getElementById('modal-badge').textContent = item.categoryName;
+      document.getElementById('modal-title').textContent = item.name;
+      document.getElementById('modal-location').textContent = item.location;
+      document.getElementById('modal-era').textContent = item.era;
+      document.getElementById('modal-ticket').textContent = item.ticket;
+      document.getElementById('modal-history').textContent = item.history;
+      document.getElementById('modal-architecture').textContent = item.architecture;
+      document.getElementById('modal-hours').textContent = item.hours;
+
+      const modal = document.getElementById('detail-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('detail-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = 'auto';
+    }
+
+    document.getElementById('detail-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'detail-modal') closeModal();
+    });
+
+    function loadQuiz() {
+      answered = false;
+      const q = quizData[currentQuizIndex];
+      document.getElementById('quiz-progress').textContent = `Câu ${currentQuizIndex + 1} / ${quizData.length}`;
+      document.getElementById('quiz-question').textContent = q.question;
+      
+      const optionsDiv = document.getElementById('quiz-options');
+      optionsDiv.innerHTML = '';
+      
+      const feedback = document.getElementById('quiz-feedback');
+      feedback.classList.add('hidden');
+      document.getElementById('next-btn').classList.add('hidden');
+
+      q.options.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.className = "w-full text-left p-4 rounded-xl border border-amber-900/15 hover:border-vermilion hover:bg-amber-50/70 text-sm font-medium text-ink transition flex items-center gap-3";
+        btn.innerHTML = `<span class="w-7 h-7 rounded-full bg-amber-100 text-vermilion font-bold flex items-center justify-center text-xs">${String.fromCharCode(65 + idx)}</span> <span>${opt}</span>`;
+        btn.onclick = () => selectAnswer(idx, btn);
+        optionsDiv.appendChild(btn);
+      });
+    }
+
+    function selectAnswer(selectedIndex, btnElement) {
+      if (answered) return;
+      answered = true;
+
+      const q = quizData[currentQuizIndex];
+      const allButtons = document.getElementById('quiz-options').children;
+      const feedback = document.getElementById('quiz-feedback');
+
+      if (selectedIndex === q.correct) {
+        score++;
+        btnElement.classList.add('bg-emerald-50', 'border-emerald-600', 'text-emerald-900');
+        feedback.className = "mt-5 p-4 rounded-xl text-sm leading-relaxed bg-emerald-50 border border-emerald-200 text-emerald-900";
+        feedback.innerHTML = `<strong>Chính xác!</strong> ${q.explanation}`;
+      } else {
+        btnElement.classList.add('bg-red-50', 'border-red-600', 'text-red-900');
+        allButtons[q.correct].classList.add('bg-emerald-50', 'border-emerald-600', 'text-emerald-900');
+        feedback.className = "mt-5 p-4 rounded-xl text-sm leading-relaxed bg-red-50 border border-red-200 text-red-900";
+        feedback.innerHTML = `<strong>Chưa chính xác!</strong> ${q.explanation}`;
+      }
+
+      feedback.classList.remove('hidden');
+      const nextBtn = document.getElementById('next-btn');
+      nextBtn.textContent = currentQuizIndex < quizData.length - 1 ? "Câu tiếp theo →" : "Xem kết quả";
+      nextBtn.classList.remove('hidden');
+    }
+
+    function nextQuestion() {
+      currentQuizIndex++;
+      if (currentQuizIndex < quizData.length) {
+        loadQuiz();
+      } else {
+        const quizBody = document.getElementById('quiz-body');
+        quizBody.innerHTML = `
+          <div class="text-center py-6">
+            <div class="w-16 h-16 rounded-full bg-amber-100 text-vermilion font-serif font-bold text-2xl flex items-center justify-center mx-auto mb-4">
+              ${score}/${quizData.length}
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-ink">Hoàn Thành Thử Thách!</h3>
+            <p class="text-muted text-sm mt-2 max-w-md mx-auto">
+              Bạn đã trả lời đúng <strong>${score} trên ${quizData.length}</strong> câu hỏi về di sản văn hóa lịch sử Thăng Long – Hà Nội.
+            </p>
+            <button onclick="restartQuiz()" class="mt-6 px-6 py-2.5 rounded-lg bg-vermilion hover:bg-vermilionDark text-white text-sm font-semibold transition">
+              Làm lại bài trắc nghiệm
+            </button>
+          </div>
+        `;
+      }
+    }
+
+    function restartQuiz() {
+      currentQuizIndex = 0;
+      score = 0;
+      const quizBody = document.getElementById('quiz-body');
+      quizBody.innerHTML = `
+        <h3 id="quiz-question" class="font-serif text-xl font-bold text-ink mb-5"></h3>
+        <div id="quiz-options" class="space-y-3"></div>
+        <div id="quiz-feedback" class="hidden mt-5 p-4 rounded-xl text-sm leading-relaxed"></div>
+        <div class="mt-6 flex justify-end">
+          <button id="next-btn" onclick="nextQuestion()" class="hidden px-5 py-2.5 rounded-lg bg-bronze hover:bg-amber-700 text-white text-sm font-semibold transition">
+            Câu tiếp theo →
+          </button>
+        </div>
+      `;
+      loadQuiz();
+    }
+
+    renderRelics();
+    loadQuiz();
+  </script>
+</body>
+</html>
