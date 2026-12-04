@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thăng Long - Hà Nội | Di Sản Nghìn Năm Văn Hiến</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tải Google Fonts: Inter cho nội dung và Playfair Display cho tiêu đề mang nét cổ điển -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <!-- Font Awesome cho các biểu tượng văn hóa, lịch sử -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        heritage: {
+                            red: '#8B1E24',      // Đỏ son cung đình
+                            darkRed: '#631217',
+                            gold: '#C89D54',     // Vàng đồng cổ kính
+                            lightGold: '#F4EBD9',
+                            cream: '#FAF6F0',    // Nền giấy dó nhẹ nhàng
+                            ink: '#2C241E',      // Màu mực tàu
+                            stone: '#5C5346'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-heritage-cream text-heritage-ink font-sans antialiased selection:bg-heritage-red selection:text-white">
+
+    <!-- Thanh điều hướng (Navbar) -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-heritage-cream/95 backdrop-blur-md border-b border-heritage-gold/30 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo thương hiệu -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-heritage-red flex items-center justify-center text-heritage-gold shadow-md group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-landmark text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-xl sm:text-2xl text-heritage-red tracking-tight block leading-none">Thăng Long</span>
+                        <span class="text-xs uppercase tracking-widest text-heritage-stone font-medium">Di Sản Hà Nội</span>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#gioi-thieu" class="text-heritage-ink hover:text-heritage-red font-medium transition-colors">Tổng Quan</a>
+                    <a href="#danh-sach-di-tich" class="text-heritage-ink hover:text-heritage-red font-medium transition-colors">Quần Thể Di Tích</a>
+                    <a href="#goc-do-vui" class="text-heritage-ink hover:text-heritage-red font-medium transition-colors">Thử Tài Sử Việt</a>
+                    <a href="#danh-sach-di-tich" class="px-5 py-2.5 rounded-full bg-heritage-red text-white font-medium text-sm hover:bg-heritage-darkRed transition-all shadow-md hover:shadow-lg flex items-center gap-2">
+                        <span>Khám Phá Ngay</span>
+                        <i class="fa-solid fa-compass"></i>
+                    </a>
+                </nav>
+
+                <!-- Nút Menu Mobile -->
+                <button id="mobile-menu-btn" aria-label="Mở menu" class="md:hidden p-3 rounded-lg text-heritage-ink hover:bg-heritage-lightGold focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-heritage-cream border-b border-heritage-gold/30 px-4 pt-2 pb-6 space-y-3 shadow-lg">
+            <a href="#gioi-thieu" class="block py-2.5 px-3 rounded-lg text-base font-medium text-heritage-ink hover:bg-heritage-lightGold hover:text-heritage-red">Tổng Quan</a>
+            <a href="#danh-sach-di-tich" class="block py-2.5 px-3 rounded-lg text-base font-medium text-heritage-ink hover:bg-heritage-lightGold hover:text-heritage-red">Quần Thể Di Tích</a>
+            <a href="#goc-do-vui" class="block py-2.5 px-3 rounded-lg text-base font-medium text-heritage-ink hover:bg-heritage-lightGold hover:text-heritage-red">Thử Tài Sử Việt</a>
+        </div>
+    </header>
+
+    <!-- Hero Banner Ấn Tượng -->
+    <section id="gioi-thieu" class="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden bg-gradient-to-br from-heritage-darkRed via-heritage-red to-[#4A0D10] text-white">
+        <!-- Họa tiết trang trí nền mang âm hưởng trống đồng / hoa văn cổ -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none flex items-center justify-center">
+            <div class="w-[600px] h-[600px] md:w-[850px] md:h-[850px] rounded-full border-[24px] border-dashed border-heritage-gold animate-[spin_120s_linear_infinite]"></div>
+            <div class="absolute w-[420px] h-[420px] md:w-[600px] md:h-[600px] rounded-full border-[12px] border-dotted border-heritage-gold"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-heritage-gold/40 text-heritage-lightGold text-xs sm:text-sm font-medium mb-6">
+                <i class="fa-solid fa-dragon text-heritage-gold"></i>
+                <span>Từ Chiếu Dời Đô Năm 1010 Đến Thủ Đô Ngàn Năm Văn Hiến</span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight mb-6">
+                Hào Khí <span class="text-heritage-gold italic">Thăng Long</span><br>
+                Dấu Ấn <span class="underline decoration-heritage-gold/60 decoration-4 underline-offset-8">Hà Nội</span>
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-heritage-lightGold/90 font-light leading-relaxed mb-10">
+                Hành trình ngược dòng thời gian khám phá những công trình kiến trúc cổ kính, chứng nhân lịch sử hào hùng và chiều sâu văn hóa tâm linh giữa lòng Thủ đô.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#danh-sach-di-tich" class="w-full sm:w-auto px-8 py-4 rounded-full bg-heritage-gold text-heritage-ink font-semibold text-base hover:bg-[#d8ae63] transition-all shadow-xl hover:shadow-2xl flex items-center justify-center gap-2">
+                    <span>Khám Phá Di Tích</span>
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+                <a href="#goc-do-vui" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white/10 hover:bg-white/20 border border-white/30 text-white font-medium text-base transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-scroll text-heritage-gold"></i>
+                    <span>Đố Vui Lịch Sử</span>
+                </a>
+            </div>
+
+            <!-- Thống kê nhanh -->
+            <div class="mt-16 pt-10 border-t border-white/15 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                <div class="p-3">
+                    <div class="font-serif text-3xl sm:text-4xl font-bold text-heritage-gold">1010</div>
+                    <div class="text-xs sm:text-sm text-heritage-lightGold/80 mt-1">Năm Vua Lý Thái Tổ Dời Đô</div>
+                </div>
+                <div class="p-3">
+                    <div class="font-serif text-3xl sm:text-4xl font-bold text-heritage-gold">5.922+</div>
+                    <div class="text-xs sm:text-sm text-heritage-lightGold/80 mt-1">Di Tích Lịch Sử - Văn Hóa</div>
+                </div>
+                <div class="p-3">
+                    <div class="font-serif text-3xl sm:text-4xl font-bold text-heritage-gold">1070</div>
+                    <div class="text-xs sm:text-sm text-heritage-lightGold/80 mt-1">Khởi Dựng Văn Miếu</div>
+                </div>
+                <div class="p-3">
+                    <div class="font-serif text-3xl sm:text-4xl font-bold text-heritage-gold">UNESCO</div>
+                    <div class="text-xs sm:text-sm text-heritage-lightGold/80 mt-1">Di Sản Văn Hóa Thế Giới</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần Danh Sách Di Tích + Bộ Lọc & Tìm Kiếm -->
+    <main id="danh-sach-di-tich" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Tiêu đề khu vực -->
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-heritage-red font-semibold tracking-wider uppercase text-xs sm:text-sm">Bản Đồ Di Sản Thủ Đô</span>
+            <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-heritage-ink mt-2 mb-4">Các Di Tích Lịch Sử Tiêu Biểu</h2>
+            <p class="text-heritage-stone text-sm sm:text-base">
+                Chọn danh mục hoặc tìm kiếm theo tên để khám phá câu chuyện lịch sử, kiến trúc và thông tin tham quan của từng địa danh.
+            </p>
+        </div>
+
+        <!-- Thanh công cụ Tìm kiếm và Lọc -->
+        <div class="bg-white p-4 sm:p-6 rounded-2xl shadow-md border border-heritage-gold/25 mb-10">
+            <div class="flex flex-col lg:flex-row gap-4 justify-between items-stretch lg:items-center">
+                <!-- Ô tìm kiếm -->
+                <div class="relative flex-grow max-w-md">
+                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-heritage-stone"></i>
+                    <input 
+                        type="text" 
+                        id="search-input" 
+                        placeholder="Tìm kiếm di tích (vd: Văn Miếu, Hỏa Lò, Chùa Một Cột...)" 
+                        class="w-full pl-11 pr-4 py-3 rounded-xl bg-heritage-cream/70 border border-heritage-gold/30 text-heritage-ink placeholder-heritage-stone/60 focus:outline-none focus:ring-2 focus:ring-heritage-red/40 focus:border-heritage-red transition-all text-sm sm:text-base"
+                    >
+                </div>
+
+                <!-- Các nút lọc theo loại hình -->
+                <div id="filter-buttons" class="flex flex-wrap gap-2">
+                    <button data-category="all" class="filter-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium transition-all bg-heritage-red text-white shadow-sm">
+                        Tất Cả
+                    </button>
+                    <button data-category="Hoàng cung" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium transition-all bg-heritage-cream text-heritage-ink hover:bg-heritage-lightGold">
+                        <i class="fa-solid fa-crown mr-1.5 text-heritage-gold"></i>Hoàng Cung
+                    </button>
+                    <button data-category="Giáo dục - Văn hóa" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium transition-all bg-heritage-cream text-heritage-ink hover:bg-heritage-lightGold">
+                        <i class="fa-solid fa-book-open mr-1.5 text-heritage-red"></i>Giáo Dục - Văn Hóa
+                    </button>
+                    <button data-category="Tâm linh - Tôn giáo" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium transition-all bg-heritage-cream text-heritage-ink hover:bg-heritage-lightGold">
+                        <i class="fa-solid fa-dharmachakra mr-1.5 text-amber-600"></i>Tâm Linh - Tôn Giáo
+                    </button>
+                    <button data-category="Cách mạng - Kháng chiến" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium transition-all bg-heritage-cream text-heritage-ink hover:bg-heritage-lightGold">
+                        <i class="fa-solid fa-star mr-1.5 text-red-600"></i>Cách Mạng - Kháng Chiến
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lưới hiển thị các thẻ di tích -->
+        <div id="heritage-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            <!-- Các thẻ sẽ được render tự động qua JavaScript -->
+        </div>
+
+        <!-- Thông báo khi không tìm thấy kết quả -->
+        <div id="empty-state" class="hidden text-center py-16 bg-white rounded-2xl border border-heritage-gold/20">
+            <div class="w-16 h-16 rounded-full bg-heritage-lightGold text-heritage-red flex items-center justify-center mx-auto mb-4 text-2xl">
+                <i class="fa-solid fa-compass"></i>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-heritage-ink mb-2">Không tìm thấy di tích phù hợp</h3>
+            <p class="text-heritage-stone text-sm mb-5">Vui lòng thử từ khóa khác hoặc chọn lại danh mục "Tất Cả".</p>
+            <button id="reset-filter-btn" class="px-5 py-2.5 rounded-xl bg-heritage-red text-white text-sm font-medium hover:bg-heritage-darkRed transition-colors">
+                Xem Tất Cả Di Tích
+            </button>
+        </div>
+    </main>
+
+    <!-- Góc Đố Vui Trắc Nghiệm Kiến Thức Lịch Sử -->
+    <section id="goc-do-vui" class="py-16 md:py-24 bg-heritage-lightGold/60 border-y border-heritage-gold/30">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-heritage-red/10 text-heritage-red font-semibold text-xs uppercase tracking-wider mb-3">
+                    Tương Tác Văn Hóa
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-heritage-ink">Thử Tài Hiểu Biết Thăng Long - Hà Nội</h2>
+                <p class="text-heritage-stone mt-2 text-sm sm:text-base">Trả lời 5 câu hỏi nhanh để kiểm tra mức độ am hiểu của bạn về các di sản Thủ đô.</p>
+            </div>
+
+            <!-- Khung Quiz -->
+            <div id="quiz-container" class="bg-white rounded-3xl shadow-xl border border-heritage-gold/30 p-6 sm:p-10">
+                <!-- Thanh tiến trình Quiz -->
+                <div class="flex items-center justify-between text-xs sm:text-sm font-medium text-heritage-stone mb-4">
+                    <span id="quiz-progress-text">Câu hỏi 1 / 5</span>
+                    <span id="quiz-score-badge" class="px-3 py-1 rounded-full bg-heritage-lightGold text-heritage-red font-semibold">Điểm: 0</span>
+                </div>
+                <div class="w-full h-2.5 bg-heritage-cream rounded-full overflow-hidden mb-8">
+                    <div id="quiz-progress-bar" class="h-full bg-heritage-red transition-all duration-500 rounded-full" style="width: 20%;"></div>
+                </div>
+
+                <!-- Khu vực câu hỏi -->
+                <div id="quiz-question-box">
+                    <h3 id="quiz-question" class="font-serif text-xl sm:text-2xl font-bold text-heritage-ink mb-6 leading-snug">
+                        Đang tải câu hỏi...
+                    </h3>
+                    <div id="quiz-options" class="space-y-3">
+                        <!-- Các lựa chọn đáp án render bằng JS -->
+                    </div>
+                </div>
+
+                <!-- Phản hồi giải thích sau khi chọn đáp án -->
+                <div id="quiz-feedback" class="hidden mt-6 p-4 rounded-2xl bg-heritage-cream border border-heritage-gold/40">
+                    <p id="quiz-feedback-title" class="font-bold text-sm sm:text-base mb-1"></p>
+                    <p id="quiz-feedback-desc" class="text-xs sm:text-sm text-heritage-stone leading-relaxed"></p>
+                </div>
+
+                <!-- Nút tiếp theo -->
+                <div class="mt-8 flex justify-end">
+                    <button id="quiz-next-btn" class="hidden px-6 py-3 rounded-xl bg-heritage-red text-white font-medium text-sm sm:text-base hover:bg-heritage-darkRed transition-all shadow-md flex items-center gap-2">
+                        <span>Câu Tiếp Theo</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Màn hình kết quả tổng kết -->
+                <div id="quiz-result-box" class="hidden text-center py-6">
+                    <div class="w-20 h-20 rounded-full bg-heritage-gold/20 text-heritage-red flex items-center justify-center mx-auto mb-5 text-4xl">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-heritage-ink mb-2">Hoàn Thành Thử Thách!</h3>
+                    <p id="quiz-final-score" class="text-lg font-semibold text-heritage-red mb-3"></p>
+                    <p id="quiz-final-message" class="text-heritage-stone text-sm sm:text-base max-w-lg mx-auto mb-8"></p>
+                    <button id="quiz-restart-btn" class="px-7 py-3.5 rounded-full bg-heritage-red text-white font-medium hover:bg-heritage-darkRed transition-all shadow-md inline-flex items-center gap-2">
+                        <i class="fa-solid fa-rotate-right"></i>
+                        <span>Chơi Lại Từ Đầu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-heritage-ink text-heritage-lightGold/80 pt-14 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-9 h-9 rounded-lg bg-heritage-red flex items-center justify-center text-heritage-gold">
+                            <i class="fa-solid fa-landmark"></i>
+                        </div>
+                        <span class="font-serif font-bold text-xl text-white">Thăng Long - Hà Nội</span>
+                    </div>
+                    <p class="text-sm leading-relaxed text-heritage-lightGold/70">
+                        Chuyên trang giới thiệu, bảo tồn và lan tỏa giá trị các di tích lịch sử, danh lam thắng cảnh tiêu biểu của Thủ đô Hà Nội nghìn năm văn hiến.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-white mb-4">Khám Phá Nhanh</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#gioi-thieu" class="hover:text-heritage-gold transition-colors">Tổng Quan Lịch Sử</a></li>
+                        <li><a href="#danh-sach-di-tich" class="hover:text-heritage-gold transition-colors">Danh Sách Di Tích Tiêu Biểu</a></li>
+                        <li><a href="#goc-do-vui" class="hover:text-heritage-gold transition-colors">Trắc Nghiệm Kiến Thức</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-white mb-4">Lưu Ý Tham Quan</h4>
+                    <p class="text-sm leading-relaxed text-heritage-lightGold/70">
+                        Khi đến thăm các di tích lịch sử và không gian tâm linh tại Hà Nội, du khách vui lòng mặc trang phục lịch sự, giữ gìn vệ sinh chung và tuân thủ quy định của Ban Quản Lý di tích.
+                    </p>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-heritage-lightGold/60 gap-4">
+                <p>&copy; 2026 Di Sản Văn Hóa Thăng Long - Hà Nội. Thiết kế phục vụ mục đích giáo dục & quảng bá văn hóa.</p>
+                <div class="flex items-center gap-4">
+                    <span><i class="fa-solid fa-heart text-heritage-red mr-1"></i> Tự hào Việt Nam</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Chi Tiết Di Tích -->
+    <div id="heritage-modal" class="fixed inset-0 z-50 hidden overflow-y-auto" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+        <!-- Lớp nền mờ -->
+        <div id="modal-backdrop" class="fixed inset-0 bg-black/70 backdrop-blur-sm transition-opacity"></div>
+
+        <div class="flex min-h-full items-center justify-center p-4 sm:p-6">
+            <div class="relative w-full max-w-3xl rounded-3xl bg-white shadow-2xl border border-heritage-gold/40 overflow-hidden transform transition-all">
+                <!-- Nút đóng Modal -->
+                <button id="close-modal-btn" aria-label="Đóng cửa sổ" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/50 hover:bg-heritage-red text-white flex items-center justify-center transition-colors">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+
+                <!-- Banner đầu Modal -->
+                <div id="modal-banner" class="relative h-56 sm:h-72 bg-heritage-red overflow-hidden">
+                    <img id="modal-image" src="" alt="" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent"></div>
+                    <div class="absolute bottom-5 left-6 right-6 text-white">
+                        <div class="flex flex-wrap items-center gap-2 mb-2">
+                            <span id="modal-category" class="px-3 py-1 rounded-full bg-heritage-gold text-heritage-ink text-xs font-bold"></span>
+                            <span id="modal-era" class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-sm text-white text-xs font-medium"></span>
+                        </div>
+                        <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold leading-tight"></h3>
+                    </div>
+                </div>
+
+                <!-- Nội dung chi tiết Modal -->
+                <div class="p-6 sm:p-8 max-h-[65vh] overflow-y-auto space-y-6">
+                    <!-- Địa chỉ -->
+                    <div class="flex items-start gap-3 p-3.5 rounded-xl bg-heritage-cream border border-heritage-gold/25">
+                        <i class="fa-solid fa-location-dot text-heritage-red mt-1"></i>
+                        <div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-heritage-stone block">Địa Chỉ</span>
+                            <span id="modal-address" class="text-sm sm:text-base font-medium text-heritage-ink"></span>
+                        </div>
+                    </div>
+
+                    <!-- Lịch sử hình thành -->
+                    <div>
+                        <h4 class="font-serif text-lg sm:text-xl font-bold text-heritage-red mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-scroll text-heritage-gold text-base"></i>
+                            <span>Lịch Sử Hình Thành</span>
+                        </h4>
+                        <p id="modal-history" class="text-sm sm:text-base text-heritage-ink/90 leading-relaxed"></p>
+                    </div>
+
+                    <!-- Giá trị kiến trúc & văn hóa -->
+                    <div>
+                        <h4 class="font-serif text-lg sm:text-xl font-bold text-heritage-red mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-torii-gate text-heritage-gold text-base"></i>
+                            <span>Giá Trị Kiến Trúc & Văn Hóa</span>
+                        </h4>
+                        <p id="modal-architecture" class="text-sm sm:text-base text-heritage-ink/90 leading-relaxed"></p>
+                    </div>
+
+                    <!-- Thông tin tham quan -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="p-4 rounded-2xl bg-heritage-lightGold/60 border border-heritage-gold/30">
+                            <div class="flex items-center gap-2 text-heritage-red font-semibold text-sm mb-1">
+                                <i class="fa-regular fa-clock"></i>
+                                <span>Giờ Mở Cửa</span>
+                            </div>
+                            <p id="modal-hours" class="text-sm text-heritage-ink font-medium"></p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-heritage-lightGold/60 border border-heritage-gold/30">
+                            <div class="flex items-center gap-2 text-heritage-red font-semibold text-sm mb-1">
+                                <i class="fa-solid fa-ticket"></i>
+                                <span>Giá Vé Tham Khảo</span>
+                            </div>
+                            <p id="modal-price" class="text-sm text-heritage-ink font-medium"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chân Modal -->
+                <div class="px-6 py-4 bg-heritage-cream border-t border-heritage-gold/25 flex justify-end">
+                    <button id="modal-bottom-close" class="px-6 py-2.5 rounded-xl bg-heritage-red text-white text-sm font-medium hover:bg-heritage-darkRed transition-colors">
+                        Đóng Thông Tin
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mã JavaScript xử lý dữ liệu, lọc, Modal và Quiz -->
+    <script>
+        // 1. Dữ liệu các di tích lịch sử nổi tiếng tại Hà Nội
+        // Sử dụng hình ảnh minh họa nghệ thuật kèm fallback an toàn
+        const HERITAGE_SITES = [
+            {
+                id: 'hoang-thanh',
+                name: 'Hoàng Thành Thăng Long',
+                category: 'Hoàng cung',
+                era: 'Thế kỷ XI - XIX (Triều Lý - Nguyễn)',
+                address: 'Số 19C Hoàng Diệu, Quận Ba Đình, Hà Nội',
+                summary: 'Quần thể di tích gắn liền với lịch sử kinh thành Thăng Long - Hà Nội qua nhiều triều đại phong kiến và được UNESCO công nhận là Di sản Văn hóa Thế giới.',
+                history: 'Khởi dựng từ năm 1010 dưới triều vua Lý Thái Tổ sau Chiếu dời đô từ Hoa Lư ra Đại La. Trải qua các triều đại Lý, Trần, Lê sơ, Mạc và Lê Trung Hưng, nơi đây luôn là trung tâm quyền lực chính trị, văn hóa bậc nhất của quốc gia Đại Việt.',
+                architecture: 'Nổi bật với Đoan Môn, Điện Kính Thiên với đôi rồng đá chạm khắc tinh xảo thời Lê sơ, Cột cờ Hà Nội uy nghi và khu khảo cổ học 18 Hoàng Diệu lưu giữ hàng triệu hiện vật quý giá chồng xếp qua nhiều tầng văn hóa.',
+                hours: '08:00 – 17:00 (Từ Thứ Ba đến Chủ Nhật)',
+                price: '100.000 VNĐ / người lớn (Miễn phí trẻ em dưới 15 tuổi)',
+                icon: 'fa-crown',
+                accentColor: 'from-amber-800 to-red-900',
+                image: 'https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 'van-mieu',
+                name: 'Văn Miếu - Quốc Tử Giám',
+                category: 'Giáo dục - Văn hóa',
+                era: 'Năm 1070 (Triều Lý)',
+                address: 'Số 58 Quốc Tử Giám, Quận Đống Đa, Hà Nội',
+                summary: 'Trường đại học đầu tiên của Việt Nam, biểu tượng của truyền thống hiếu học, tôn sư trọng đạo và tinh hoa Nho học Việt Nam.',
+                history: 'Văn Miếu được xây dựng năm 1070 dưới thời vua Lý Thánh Tông để thờ Khổng Tử và các bậc hiền triết. Đến năm 1076, vua Lý Nhân Tông cho lập Quốc Tử Giám bên cạnh, trở thành trường quốc học đào tạo nhân tài cho đất nước suốt hơn 700 năm.',
+                architecture: 'Quần thể kiến trúc gỗ truyền thống hài hòa gồm Văn Miếu Môn, Đại Trung Môn, Khuê Văn Các (biểu tượng của Thủ đô Hà Nội), Giếng Thiên Quang, 82 Bia Tiến sĩ được UNESCO vinh danh Di sản Tư liệu Thế giới và khu Điện Đại Thành.',
+                hours: '08:00 – 17:00 (Mở cửa tất cả các ngày trong tuần)',
+                price: '70.000 VNĐ / người lớn; 35.000 VNĐ / học sinh, sinh viên',
+                icon: 'fa-book-open',
+                accentColor: 'from-red-900 to-stone-900',
+                image: 'https://images.unsplash.com/photo-1555921015-5532091f6026?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 'ho-hoan-kiem',
+                name: 'Hồ Hoàn Kiếm & Đền Ngọc Sơn',
+                category: 'Tâm linh - Tôn giáo',
+                era: 'Thế kỷ XV - XIX',
+                address: 'Phố Đinh Tiên Hoàng, Quận Hoàn Kiếm, Hà Nội',
+                summary: 'Trái tim của Thủ đô Hà Nội, gắn liền với truyền thuyết vua Lê Thái Tổ trả gươm thần cho Rùa Vàng và quần thể kiến trúc Tháp Bút, Cầu Thê Húc.',
+                history: 'Trước kia hồ có tên là Lục Thủy. Sau cuộc khởi nghĩa Lam Sơn thắng lợi thế kỷ XV, truyền thuyết kể rằng vua Lê Lợi dạo thuyền trên hồ và hoàn trả thanh gươm báu Thuận Thiên cho thần Kim Quy, từ đó hồ mang tên Hoàn Kiếm. Đền Ngọc Sơn được dựng trên đảo Ngọc vào thế kỷ XIX.',
+                architecture: 'Quần thể hài hòa giữa thiên nhiên và kiến trúc cổ: Tháp Rùa rêu phong giữa hồ, Tháp Bút viết ba chữ "Tả Thanh Thiên", Đài Nghiên, cầu Thê Húc sơn son cong như con tôm dẫn vào cổng Đắc Nguyệt Lâu và đền thờ Đức Thánh Trần cùng Văn Xương Đế Quân.',
+                hours: '08:00 – 18:00 (Thứ Bảy, Chủ Nhật mở đến 21:00)',
+                price: '50.000 VNĐ / người lớn (Tham quan Đền Ngọc Sơn)',
+                icon: 'fa-torii-gate',
+                accentColor: 'from-emerald-900 to-teal-950',
+                image: 'https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 'hoa-lo',
+                name: 'Di Tích Nhà Tù Hỏa Lò',
+                category: 'Cách mạng - Kháng chiến',
+                era: 'Năm 1896 (Thời kỳ Kháng chiến)',
+                address: 'Số 1 Phố Hỏa Lò, Quận Hoàn Kiếm, Hà Nội',
+                summary: 'Chứng nhân lịch sử ghi dấu tinh thần đấu tranh kiên cường, bất khuất của các chiến sĩ yêu nước Việt Nam trong hai cuộc kháng chiến.',
+                history: 'Được thực dân Pháp xây dựng năm 1896 trên đất làng Phụ Khánh (nơi chuyên làm ấm đất, siêu đất nên gọi là Hỏa Lò) với tên gọi Maison Centrale. Nơi đây từng giam giữ hàng vạn nhà yêu nước và chiến sĩ cách mạng Việt Nam trước năm 1954, sau đó là nơi giam giữ phi công Mỹ giai đoạn 1964–1973.',
+                architecture: 'Kiến trúc nhà giam kiên cố với tường đá dày, cổng vòm đặc trưng, khu xà lim, máy chém thời thực dân và không gian trưng bày tái hiện sinh động ý chí biến nhà tù thành trường học cách mạng. Hiện nay có thêm tour đêm "Đêm Thiêng Liêng" đầy xúc động.',
+                hours: '08:00 – 17:00 hàng ngày (Tour đêm vào cuối tuần)',
+                price: '50.000 VNĐ / người lớn (Miễn phí người có công, trẻ dưới 15 tuổi)',
+                icon: 'fa-landmark-flag',
+                accentColor: 'from-stone-800 to-zinc-950',
+                image: 'https://images.unsplash.com/photo-1599708153386-62bf3f035c78?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 'lang-bac',
+                name: 'Lăng Chủ Tịch Hồ Chí Minh',
+                category: 'Cách mạng - Kháng chiến',
+                era: 'Khởi công 1973 - Khánh thành 1975',
+                address: 'Số 2 Hùng Vương, Quận Ba Đình, Hà Nội',
+                summary: 'Công trình có ý nghĩa chính trị và văn hóa sâu sắc, nơi yên nghỉ của Chủ tịch Hồ Chí Minh vĩ đại tại Quảng trường Ba Đình lịch sử.',
+                history: 'Lăng được khởi công xây dựng ngày 2/9/1973 và khánh thành ngày 29/8/1975 ngay tại lễ đài cũ giữa Quảng trường Ba Đình – nơi Bác Hồ đọc bản Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa ngày 2/9/1945.',
+                architecture: 'Công trình mang dáng dấp đài sen cách điệu ba lớp vững chãi, cao 21,6 mét, ốp đá granite và đá quý từ khắp mọi miền Tổ quốc. Xung quanh là vườn cây bốn mùa xanh tươi, Nhà sàn Bác Hồ, Ao cá và Bảo tàng Hồ Chí Minh.',
+                hours: '07:30 – 10:30 (Mùa nóng) / 08:00 – 11:00 (Mùa lạnh) - Đóng cửa Thứ Hai & Thứ Sáu',
+                price: 'Miễn phí đối với công dân Việt Nam (Khách nước ngoài: 25.000 VNĐ)',
+                icon: 'fa-star',
+                accentColor: 'from-red-800 to-amber-950',
+                image: 'https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 'chua-mot-cot',
+                name: 'Chùa Một Cột (Diên Hựu Tự)',
+                category: 'Tâm linh - Tôn giáo',
+                era: 'Năm 1049 (Triều Lý)',
+                address: 'Phố Chùa Một Cột, Quận Ba Đình, Hà Nội',
+                summary: 'Ngôi chùa có kiến trúc độc đáo bậc nhất châu Á với hình dáng như một đóa hoa sen vươn lên từ mặt nước hồ Linh Chiểu.',
+                history: 'Chùa được khởi công vào mùa đông năm 1049 dưới triều vua Lý Thái Tông. Tương truyền nhà vua chiêm bao thấy Phật Quan Âm ngồi trên tòa sen dắt vua lên đài, nên đã cho dựng ngôi chùa trên một cột đá giữa hồ theo lời khuyên của thiền sư Thiền Tuệ, đặt tên là Diên Hựu (phúc lành dài lâu).',
+                architecture: 'Đài Liên Hoa bằng gỗ có mái cong bốn góc thanh thoát, đặt trên một cột trụ đá cao 4 mét gồm hai khối gắn kết tài tình giữa lòng hồ vuông vức, tạo nên tổng thể kiến trúc giàu tính triết lý Phật giáo và thẩm mỹ dân gian Việt Nam.',
+                hours: '07:00 – 18:00 hàng ngày',
+                price: 'Miễn phí tham quan đối với người Việt Nam',
+                icon: 'fa-dharmachakra',
+                accentColor: 'from-amber-700 to-orange-950',
+                image: 'https://images.unsplash.com/photo-1565967511849-76a60a516170?auto=format&fit=crop&w=900&q=80'
+            }
+        ];
+
+        // 2. Dữ liệu câu hỏi trắc nghiệm (Quiz)
+        const QUIZ_DATA = [
+            {
+                question: 'Vua Lý Thái Tổ đã ban hành Chiếu dời đô, chuyển kinh đô từ Hoa Lư ra thành Đại La và đổi tên thành Thăng Long vào năm nào?',
+                options: ['Năm 938', 'Năm 1010', 'Năm 1070', 'Năm 1288'],
+                correctIndex: 1,
+                explanation: 'Mùa thu năm Canh Tuất (1010), vua Lý Thái Tổ dời đô từ Hoa Lư ra Đại La, thấy rồng vàng bay lên nên đổi tên kinh đô mới là Thăng Long.'
+            },
+            {
+                question: 'Công trình kiến trúc nào trong quần thể Văn Miếu - Quốc Tử Giám được chọn làm biểu tượng chính thức của Thủ đô Hà Nội?',
+                options: ['Đại Trung Môn', 'Khuê Văn Các', 'Điện Đại Thành', 'Văn Miếu Môn'],
+                correctIndex: 1,
+                explanation: 'Khuê Văn Các (xây dựng năm 1805) với kiến trúc gác vuông tám mái thanh thoát là biểu tượng văn hóa, hiếu học của Thủ đô Hà Nội.'
+            },
+            {
+                question: 'Tên chữ cổ của Chùa Một Cột là gì?',
+                options: ['Trấn Quốc Tự', 'Diên Hựu Tự', 'Báo Thiên Tự', 'Một Cột Tự'],
+                correctIndex: 1,
+                explanation: 'Chùa Một Cột có tên chữ là Diên Hựu Tự, mang ý nghĩa "phúc lành dài lâu", được khởi dựng năm 1049 dưới thời vua Lý Thái Tông.'
+            },
+            {
+                question: 'Cây cầu sơn son dẫn từ bờ vào cổng Đền Ngọc Sơn trên Hồ Hoàn Kiếm có tên là gì?',
+                options: ['Cầu Long Biên', 'Cầu Thê Húc', 'Cầu Nhật Tân', 'Cầu Chương Dương'],
+                correctIndex: 1,
+                explanation: 'Cầu Thê Húc (nghĩa là "nơi đậu ánh sáng mặt trời buổi sớm") do danh sĩ Nguyễn Văn Siêu xây dựng năm 1865.'
+            },
+            {
+                question: 'Hoàng Thành Thăng Long được UNESCO công nhận là Di sản Văn hóa Thế giới vào năm nào?',
+                options: ['Năm 2000', 'Năm 2005', 'Năm 2010', 'Năm 2015'],
+                correctIndex: 2,
+                explanation: 'Đúng dịp kỷ niệm 1000 năm Thăng Long - Hà Nội (tháng 8/2010), Khu Trung tâm Hoàng thành Thăng Long đã được UNESCO vinh danh là Di sản Văn hóa Thế giới.'
+            }
+        ];
+
+        // Biến trạng thái bộ lọc
+        let currentCategory = 'all';
+        let currentSearch = '';
+
+        // Các phần tử DOM
+        const heritageGrid = document.getElementById('heritage-grid');
+        const emptyState = document.getElementById('empty-state');
+        const searchInput = document.getElementById('search-input');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const resetFilterBtn = document.getElementById('reset-filter-btn');
+
+        // Hàm render danh sách thẻ di tích
+        function renderHeritageCards() {
+            const filtered = HERITAGE_SITES.filter(site => {
+                const matchCategory = currentCategory === 'all' || site.category === currentCategory;
+                const searchLower = currentSearch.toLowerCase().trim();
+                const matchSearch = !searchLower || 
+                    site.name.toLowerCase().includes(searchLower) ||
+                    site.summary.toLowerCase().includes(searchLower) ||
+                    site.address.toLowerCase().includes(searchLower) ||
+                    site.era.toLowerCase().includes(searchLower);
+                return matchCategory && matchSearch;
+            });
+
+            heritageGrid.innerHTML = '';
+
+            if (filtered.length === 0) {
+                heritageGrid.classList.add('hidden');
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            heritageGrid.classList.remove('hidden');
+            emptyState.classList.add('hidden');
+
+            filtered.forEach(site => {
+                const card = document.createElement('article');
+                card.className = 'group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl border border-heritage-gold/25 transition-all duration-300 flex flex-col hover:-translate-y-1';
+                
+                // Fallback hình ảnh nghệ thuật nếu ảnh mạng không tải được
+                const fallbackUrl = `https://placehold.co/800x500/8B1E24/F4EBD9?text=${encodeURIComponent(site.name)}`;
+
+                card.innerHTML = `
+                    <div class="relative h-52 sm:h-56 overflow-hidden bg-gradient-to-br ${site.accentColor}">
+                        <img 
+                            src="${site.image}" 
+                            alt="${site.name}" 
+                            onerror="this.onerror=null; this.src='${fallbackUrl}';"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-95"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"></div>
+                        
+                        <!-- Nhãn loại hình -->
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-heritage-cream/95 backdrop-blur-sm text-heritage-red text-xs font-semibold shadow-sm">
+                            ${site.category}
+                        </span>
+
+                        <!-- Icon góc phải -->
+                        <div class="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-black/40 backdrop-blur-sm text-heritage-gold flex items-center justify-center">
+                            <i class="fa-solid ${site.icon} text-sm"></i>
+                        </div>
+
+                        <!-- Niên đại ở đáy ảnh -->
+                        <div class="absolute bottom-3 left-4 right-4 flex items-center gap-1.5 text-heritage-lightGold text-xs font-medium">
+                            <i class="fa-regular fa-hourglass-half text-heritage-gold"></i>
+                            <span>${site.era}</span>
+                        </div>
+                    </div>
+
+                    <div class="p-5 sm:p-6 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif text-xl font-bold text-heritage-ink group-hover:text-heritage-red transition-colors mb-2.5">
+                                ${site.name}
+                            </h3>
+                            <p class="text-heritage-stone text-sm leading-relaxed line-clamp-3 mb-4">
+                                ${site.summary}
+                            </p>
+                        </div>
+
+                        <div class="pt-4 border-t border-heritage-gold/20 space-y-4">
+                            <div class="flex items-start gap-2 text-xs text-heritage-stone">
+                                <i class="fa-solid fa-location-dot text-heritage-red mt-0.5 shrink-0"></i>
+                                <span class="line-clamp-1">${site.address}</span>
+                            </div>
+
+                            <button 
+                                onclick="openHeritageModal('${site.id}')" 
+                                class="w-full py-3 px-4 rounded-xl bg-heritage-cream hover:bg-heritage-red text-heritage-red hover:text-white font-semibold text-sm border border-heritage-red/20 hover:border-heritage-red transition-all flex items-center justify-center gap-2"
+                            >
+                                <span>Xem Chi Tiết Di Tích</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+                heritageGrid.appendChild(card);
+            });
+        }
+
+        // Xử lý sự kiện lọc danh mục
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-heritage-red', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-heritage-cream', 'text-heritage-ink');
+                });
+                btn.classList.remove('bg-heritage-cream', 'text-heritage-ink');
+                btn.classList.add('bg-heritage-red', 'text-white', 'shadow-sm');
+
+                currentCategory = btn.getAttribute('data-category');
+                renderHeritageCards();
+            });
+        });
+
+        // Xử lý tìm kiếm trực tiếp
+        searchInput.addEventListener('input', (e) => {
+            currentSearch = e.target.value;
+            renderHeritageCards();
+        });
+
+        // Nút đặt lại bộ lọc
+        resetFilterBtn.addEventListener('click', () => {
+            currentCategory = 'all';
+            currentSearch = '';
+            searchInput.value = '';
+            filterBtns.forEach(b => {
+                b.classList.remove('bg-heritage-red', 'text-white', 'shadow-sm');
+                b.classList.add('bg-heritage-cream', 'text-heritage-ink');
+                if (b.getAttribute('data-category') === 'all') {
+                    b.classList.remove('bg-heritage-cream', 'text-heritage-ink');
+                    b.classList.add('bg-heritage-red', 'text-white', 'shadow-sm');
+                }
+            });
+            renderHeritageCards();
+        });
+
+        // 3. Logic điều khiển Modal chi tiết di tích
+        const modal = document.getElementById('heritage-modal');
+        const modalBackdrop = document.getElementById('modal-backdrop');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+        const modalBottomClose = document.getElementById('modal-bottom-close');
+
+        function openHeritageModal(siteId) {
+            const site = HERITAGE_SITES.find(item => item.id === siteId);
+            if (!site) return;
+
+            const fallbackUrl = `https://placehold.co/900x500/8B1E24/F4EBD9?text=${encodeURIComponent(site.name)}`;
+            const modalImg = document.getElementById('modal-image');
+            modalImg.src = site.image;
+            modalImg.alt = site.name;
+            modalImg.onerror = function() {
+                this.onerror = null;
+                this.src = fallbackUrl;
+            };
+
+            document.getElementById('modal-category').textContent = site.category;
+            document.getElementById('modal-era').textContent = site.era;
+            document.getElementById('modal-title').textContent = site.name;
+            document.getElementById('modal-address').textContent = site.address;
+            document.getElementById('modal-history').textContent = site.history;
+            document.getElementById('modal-architecture').textContent = site.architecture;
+            document.getElementById('modal-hours').textContent = site.hours;
+            document.getElementById('modal-price').textContent = site.price;
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Khóa cuộn nền khi mở modal
+        }
+
+        function closeHeritageModal() {
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        closeModalBtn.addEventListener('click', closeHeritageModal);
+        modalBottomClose.addEventListener('click', closeHeritageModal);
+        modalBackdrop.addEventListener('click', closeHeritageModal);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                closeHeritageModal();
+            }
+        });
+
+        // 4. Logic Trò chơi Đố vui Trắc nghiệm (Quiz)
+        let currentQuestionIndex = 0;
+        let quizScore = 0;
+        let hasAnswered = false;
+
+        const quizQuestionEl = document.getElementById('quiz-question');
+        const quizOptionsEl = document.getElementById('quiz-options');
+        const quizFeedbackEl = document.getElementById('quiz-feedback');
+        const quizFeedbackTitle = document.getElementById('quiz-feedback-title');
+        const quizFeedbackDesc = document.getElementById('quiz-feedback-desc');
+        const quizNextBtn = document.getElementById('quiz-next-btn');
+        const quizProgressText = document.getElementById('quiz-progress-text');
+        const quizProgressBar = document.getElementById('quiz-progress-bar');
+        const quizScoreBadge = document.getElementById('quiz-score-badge');
+        const quizQuestionBox = document.getElementById('quiz-question-box');
+        const quizResultBox = document.getElementById('quiz-result-box');
+        const quizRestartBtn = document.getElementById('quiz-restart-btn');
+
+        function loadQuizQuestion() {
+            hasAnswered = false;
+            quizFeedbackEl.classList.add('hidden');
+            quizNextBtn.classList.add('hidden');
+
+            const q = QUIZ_DATA[currentQuestionIndex];
+            quizProgressText.textContent = `Câu hỏi ${currentQuestionIndex + 1} / ${QUIZ_DATA.length}`;
+            quizProgressBar.style.width = `${((currentQuestionIndex + 1) / QUIZ_DATA.length) * 100}%`;
+            quizQuestionEl.textContent = q.question;
+
+            quizOptionsEl.innerHTML = '';
+            const letters = ['A', 'B', 'C', 'D'];
+
+            q.options.forEach((optionText, idx) => {
+                const btn = document.createElement('button');
+                btn.className = 'w-full text-left p-4 rounded-2xl border-2 border-heritage-gold/25 bg-heritage-cream/50 hover:bg-heritage-lightGold/70 hover:border-heritage-gold transition-all flex items-center gap-3.5 font-medium text-heritage-ink text-sm sm:text-base';
+                btn.innerHTML = `
+                    <span class="w-8 h-8 rounded-lg bg-white border border-heritage-gold/40 flex items-center justify-center font-bold text-heritage-red shrink-0">${letters[idx]}</span>
+                    <span>${optionText}</span>
+                `;
+                btn.addEventListener('click', () => selectQuizAnswer(idx, btn));
+                quizOptionsEl.appendChild(btn);
+            });
+        }
+
+        function selectQuizAnswer(selectedIndex, clickedBtn) {
+            if (hasAnswered) return;
+            hasAnswered = true;
+
+            const q = QUIZ_DATA[currentQuestionIndex];
+            const allOptionBtns = quizOptionsEl.querySelectorAll('button');
+            const isCorrect = selectedIndex === q.correctIndex;
+
+            allOptionBtns.forEach((btn, idx) => {
+                btn.disabled = true;
+                btn.classList.remove('hover:bg-heritage-lightGold/70', 'hover:border-heritage-gold');
+                if (idx === q.correctIndex) {
+                    btn.classList.remove('border-heritage-gold/25', 'bg-heritage-cream/50');
+                    btn.classList.add('border-emerald-600', 'bg-emerald-50', 'text-emerald-900');
+                } else if (idx === selectedIndex && !isCorrect) {
+                    btn.classList.remove('border-heritage-gold/25', 'bg-heritage-cream/50');
+                    btn.classList.add('border-red-600', 'bg-red-50', 'text-red-900');
+                }
+            });
+
+            if (isCorrect) {
+                quizScore++;
+                quizScoreBadge.textContent = `Điểm: ${quizScore}`;
+                quizFeedbackTitle.textContent = 'Chính xác! Rất đáng khen ngợi.';
+                quizFeedbackTitle.className = 'font-bold text-sm sm:text-base mb-1 text-emerald-700';
+            } else {
+                quizFeedbackTitle.textContent = 'Chưa chính xác rồi!';
+                quizFeedbackTitle.className = 'font-bold text-sm sm:text-base mb-1 text-red-700';
+            }
+
+            quizFeedbackDesc.textContent = q.explanation;
+            quizFeedbackEl.classList.remove('hidden');
+
+            quizNextBtn.querySelector('span').textContent = 
+                currentQuestionIndex < QUIZ_DATA.length - 1 ? 'Câu Tiếp Theo' : 'Xem Kết Quả';
+            quizNextBtn.classList.remove('hidden');
+        }
+
+        quizNextBtn.addEventListener('click', () => {
+            currentQuestionIndex++;
+            if (currentQuestionIndex < QUIZ_DATA.length) {
+                loadQuizQuestion();
+            } else {
+                showQuizResult();
+            }
+        });
+
+        function showQuizResult() {
+            quizQuestionBox.classList.add('hidden');
+            quizFeedbackEl.classList.add('hidden');
+            quizNextBtn.classList.add('hidden');
+            quizResultBox.classList.remove('hidden');
+
+            document.getElementById('quiz-final-score').textContent = `Bạn đã trả lời đúng ${quizScore} / ${QUIZ_DATA.length} câu hỏi`;
+
+            let msg = '';
+            if (quizScore === QUIZ_DATA.length) {
+                msg = 'Tuyệt vời! Bạn thực sự là một "nhà sử học Thăng Long" đích thực với sự am hiểu sâu sắc về di sản Hà Nội.';
+            } else if (quizScore >= 3) {
+                msg = 'Rất tốt! Bạn nắm vững nhiều kiến thức lịch sử - văn hóa quan trọng của Thủ đô nghìn năm văn hiến.';
+            } else {
+                msg = 'Một khởi đầu thú vị! Hãy khám phá thêm thông tin các di tích phía trên và thử sức lại nhé.';
+            }
+            document.getElementById('quiz-final-message').textContent = msg;
+        }
+
+        quizRestartBtn.addEventListener('click', () => {
+            currentQuestionIndex = 0;
+            quizScore = 0;
+            quizScoreBadge.textContent = 'Điểm: 0';
+            quizResultBox.classList.add('hidden');
+            quizQuestionBox.classList.remove('hidden');
+            loadQuizQuestion();
+        });
+
+        // 5. Điều khiển Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Khởi chạy ứng dụng khi tải xong trang
+        window.addEventListener('DOMContentLoaded', () => {
+            renderHeritageCards();
+            loadQuizQuestion();
+        });
+    </script>
+</body>
+</html>
